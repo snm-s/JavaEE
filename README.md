@@ -2,6 +2,8 @@
 
 **MalinAssur** est une application web d'entreprise développée en **Java EE** (Servlets / JSP) et **Hibernate**, permettant de digitaliser la gestion d'une compagnie d'assurance. Elle propose trois espaces dédiés selon le profil utilisateur (**Client**, **Agent**, **Administrateur**) ainsi qu'un assistant conversationnel intelligent intégré.
 
+> **Migration Spring Boot :** Une version modernisée de ce projet sous **Spring Boot** est disponible sur le dépôt suivant : [malakab395/MalinAssur-SpringBoot](https://github.com/malakab395/MalinAssur-SpringBoot.git).
+
 ---
 
 ## 📋 Table des matières
